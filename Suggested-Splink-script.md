@@ -1,4 +1,16 @@
 ```python
+import pandas as pd
+import splink.duckdb.comparison_level_library as cll
+import splink.duckdb.comparison_library as cl
+from splink.duckdb.blocking_rule_library import block_on
+from splink.duckdb.linker import DuckDBLinker
+
+pd.options.display.max_columns = 100
+pd.options.display.max_colwidth = 150
+df = pd.read_parquet("cora_corrected_all_with_embeddings.parquet")
+df
+
+
 
 def get_cosine_level(column_name, threshold=0.9):
     return {
