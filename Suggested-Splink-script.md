@@ -1,4 +1,4 @@
-
+```python
 
 def get_cosine_level(column_name, threshold=0.9):
     return {
@@ -76,3 +76,4 @@ where gamma_publisher = 3
 
                  """
 )
+```
